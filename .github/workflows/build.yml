@@ -22,10 +22,10 @@ jobs:
         run: ./gradlew --no-daemon --stacktrace assembleDebug
 
       - name: Unit tests
-        run: ./gradlew --no-daemon --stacktrace testDebugUnitTest
+        run: ./gradlew --no-daemon --stacktrace testFdroidDebugUnitTest testPlaystoreDebugUnitTest
 
       - name: Lint
-        run: ./gradlew --no-daemon --stacktrace lintDebug
+        run: ./gradlew --no-daemon --stacktrace lintFdroidDebug
 
       - uses: actions/upload-artifact@v4
         if: always()
